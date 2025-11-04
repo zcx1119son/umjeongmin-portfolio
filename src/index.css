@@ -1,0 +1,28 @@
+@layer base {
+  :root {
+    --color-night-sky: #1A1E24;
+    --color-sand-light: #FBF7F0;
+    --color-sand-main:  #D4A975;
+    --color-sand-dark:  #A57E52;
+    --color-sunset:     #D84A0A;
+  }
+
+  body {
+    @apply min-h-screen m-0 p-0;
+    background-color: var(--color-night-sky);
+    color: var(--color-sand-light);
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes float {
+  0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+.animate-float { animation: float linear infinite; }
